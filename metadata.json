@@ -1,0 +1,6 @@
+{
+  "name": "Burhan Computer Academy",
+  "description": "Colorful neon glassmorphic portal and admin dashboard for Burhan Computer Academy in Pishin, Balochistan with Pashto, Urdu, and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
